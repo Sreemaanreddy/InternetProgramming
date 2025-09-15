@@ -1,5 +1,3 @@
-using System.Diagnostics;
-using MetricSystem.Models;
 using Microsoft.AspNetCore.Mvc;
 
 namespace MetricSystem.Controllers
@@ -12,14 +10,10 @@ namespace MetricSystem.Controllers
             return View();
         }
 
-        [HttpPost]
-        public IActionResult Index(MetricsModel model)
+        [HttpGet]
+        public IActionResult Privacy()
         {
-            if (ModelState.IsValid)
-            {
-                model.CalculateCelsius();
-            }
-            return View(model);
+            return View();
         }
     }
 }

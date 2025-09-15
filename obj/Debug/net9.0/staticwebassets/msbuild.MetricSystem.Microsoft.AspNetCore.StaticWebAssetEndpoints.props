@@ -1,16 +1,16 @@
 ﻿<Project>
   <ItemGroup>
-    <StaticWebAssetEndpoint Include="_content/MetricSystem/css/site.9r48337x4p.css">
-      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\site.css'))</AssetFile>
-      <Selectors><![CDATA[[]]]></Selectors>
-      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"9r48337x4p"},{"Name":"integrity","Value":"sha256-67ZlKZP0Ux7bBxSEITaXvJWgD5qDypyk5xqVstIxIt8="},{"Name":"label","Value":"_content/MetricSystem/css/site.css"}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"334"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u002267ZlKZP0Ux7bBxSEITaXvJWgD5qDypyk5xqVstIxIt8=\u0022"},{"Name":"Last-Modified","Value":"Mon, 08 Sep 2025 02:58:00 GMT"}]]]></ResponseHeaders>
-    </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="_content/MetricSystem/css/site.css">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\site.css'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
-      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-67ZlKZP0Ux7bBxSEITaXvJWgD5qDypyk5xqVstIxIt8="}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"334"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u002267ZlKZP0Ux7bBxSEITaXvJWgD5qDypyk5xqVstIxIt8=\u0022"},{"Name":"Last-Modified","Value":"Mon, 08 Sep 2025 02:58:00 GMT"}]]]></ResponseHeaders>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-t5aKJVgwpbKveVmIM4A\u002BUefFGZwvxXHll0XirgsWG1M="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"1485"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022t5aKJVgwpbKveVmIM4A\u002BUefFGZwvxXHll0XirgsWG1M=\u0022"},{"Name":"Last-Modified","Value":"Mon, 15 Sep 2025 04:22:41 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MetricSystem/css/site.xqc3ytpy2q.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\site.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"xqc3ytpy2q"},{"Name":"integrity","Value":"sha256-t5aKJVgwpbKveVmIM4A\u002BUefFGZwvxXHll0XirgsWG1M="},{"Name":"label","Value":"_content/MetricSystem/css/site.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"1485"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022t5aKJVgwpbKveVmIM4A\u002BUefFGZwvxXHll0XirgsWG1M=\u0022"},{"Name":"Last-Modified","Value":"Mon, 15 Sep 2025 04:22:41 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="_content/MetricSystem/favicon.61n19gt1b8.ico">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\favicon.ico'))</AssetFile>
@@ -23,6 +23,18 @@
       <Selectors><![CDATA[[]]]></Selectors>
       <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-Jtxf9L\u002B5ITKRc1gIRl4VbUpGkRNfOBXjYTdhJD4facM="}]]]></EndpointProperties>
       <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"5430"},{"Name":"Content-Type","Value":"image/x-icon"},{"Name":"ETag","Value":"\u0022Jtxf9L\u002B5ITKRc1gIRl4VbUpGkRNfOBXjYTdhJD4facM=\u0022"},{"Name":"Last-Modified","Value":"Mon, 08 Sep 2025 02:51:57 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MetricSystem/images/calculator-background.10a10rgoi9.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\calculator-background.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"10a10rgoi9"},{"Name":"integrity","Value":"sha256-4TQdKqJuqSpbDdQvCDNpdr6iZPxCTB6NQS7UNrJCNiE="},{"Name":"label","Value":"_content/MetricSystem/images/calculator-background.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"23068"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u00224TQdKqJuqSpbDdQvCDNpdr6iZPxCTB6NQS7UNrJCNiE=\u0022"},{"Name":"Last-Modified","Value":"Mon, 15 Sep 2025 04:06:02 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/MetricSystem/images/calculator-background.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\calculator-background.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-4TQdKqJuqSpbDdQvCDNpdr6iZPxCTB6NQS7UNrJCNiE="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"23068"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u00224TQdKqJuqSpbDdQvCDNpdr6iZPxCTB6NQS7UNrJCNiE=\u0022"},{"Name":"Last-Modified","Value":"Mon, 15 Sep 2025 04:06:02 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="_content/MetricSystem/js/site.js">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\js\site.js'))</AssetFile>

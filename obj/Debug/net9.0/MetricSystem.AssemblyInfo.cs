@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MetricSystem")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a814e8997629feb27e92138c66cc5e4d58da46d5")]
 [assembly: System.Reflection.AssemblyProductAttribute("MetricSystem")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MetricSystem")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

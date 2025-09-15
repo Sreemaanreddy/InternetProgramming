@@ -1,21 +1,11 @@
-﻿@model MetricsModel
-@{
-    ViewData["Title"] = "Fahrenheit to Celsius Converter";
-}
-<h1>Fahrenheit to Celsius Converter</h1>
-
-<form asp-action="Index" method="post">
-    <div class="text-danger" asp-validation-summary="All"></div>
-    <div>
-        <label asp-for="Fahrenheit">Fahrenheit value:</label>
-        <input asp-for="Fahrenheit" />
+﻿<div class="main-container">
+    <div class="card card-custom">
+        <div class="card-header">
+            <h2>Metric System</h2>
+        </div>
+        <div class="card-body">
+            <p>Fast and accurate metric calculations at your fingertips.</p>
+            <button class="btn btn-custom">Go to Dashboard</button>
+        </div>
     </div>
-
-    <div>
-        <label>Celsius value:</label>
-        <input value="@(Model?.Celsius?.ToString("F2"))" readonly />
-    </div>
-
-    <button type="submit">Convert</button>
-    <a asp-action="Index">Clear</a>
-</form>
+</div>

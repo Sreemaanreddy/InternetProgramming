@@ -13,6 +13,10 @@
       "PackagePath": "staticwebassets\\favicon.ico"
     },
     {
+      "Id": "C:\\Users\\yache\\OneDrive\\Desktop\\Juo_J\\SreemanReddy\\MetricSystem\\MetricSystem\\wwwroot\\images\\calculator-background.jpg",
+      "PackagePath": "staticwebassets\\images\\calculator-background.jpg"
+    },
+    {
       "Id": "C:\\Users\\yache\\OneDrive\\Desktop\\Juo_J\\SreemanReddy\\MetricSystem\\MetricSystem\\wwwroot\\js\\site.js",
       "PackagePath": "staticwebassets\\js\\site.js"
     },
